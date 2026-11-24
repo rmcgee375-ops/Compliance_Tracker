@@ -1,21 +1,21 @@
 {
   "metadata": {
-    "last_checked": "2026-11-17T03:34:27.619764",
+    "last_checked": "2026-11-24T05:11:30.522474",
     "agencies": [
       "labor-department",
       "animal-and-plant-health-inspection-service"
     ],
-    "total_updates": 17,
-    "new_updates": 17,
+    "total_updates": 43,
+    "new_updates": 43,
     "lookback_days": 7
   },
   "updates": [
     {
-      "title": "Notice of Request for Approval of a New Information Collection; Highly Pathogenic Avian Influenza: Administration of Vaccine in Zoos",
-      "type": "Notice",
-      "abstract": "In accordance with the Paperwork Reduction Act of 1995, this notice announces the Animal and Plant Health Inspection Service's intention to request approval of a new information collection for implementation of vaccination for highly pathogenic avian influenza in zoos and animal sanctuaries.",
-      "html_url": "https://www.federalregister.gov/documents/2026/11/16/2026-23302/notice-of-request-for-approval-of-a-new-information-collection-highly-pathogenic-avian-influenza",
-      "publication_date": "2026-11-16",
+      "title": "Horse Protection Amendments; Extension of Postponement of Regulations",
+      "type": "Rule",
+      "abstract": "On May 8, 2024, we published a final rule amending the horse protection regulations. The final rule was initially scheduled to go into effect on February 1, 2025, except for Sec. 11.19, which was effective on June 7, 2024. On January 28, 2025, we published a postponement of the effective date of the remaining provisions from February 1, 2025, to April 2, 2025. On March 21, 2025, we published a further delay of the effective date to February 1, 2026, and a request for comment on whether the length of the postponement should be extended. On January 28, 2026, based on developments following the issuance of the March 21, 2025, delay of effective date, we published a document further delaying the effective date of the final rule to December 31, 2026. On November 13, 2026, we published a proposed rule to remove parts of the 2024 Horse Protection final rule that were vacated by Court order from the regulations, as well as proposing to withdraw the non-vacated parts and update the regulations. As a consequence, in this document, we are issuing an extension of the postponement of the effective date of the final rule to December 31, 2027.",
+      "html_url": "https://www.federalregister.gov/documents/2026/11/23/2026-23818/horse-protection-amendments-extension-of-postponement-of-regulations",
+      "publication_date": "2026-11-23",
       "agencies": [
         {
           "raw_name": "DEPARTMENT OF AGRICULTURE",
@@ -36,14 +36,14 @@
           "slug": "animal-and-plant-health-inspection-service"
         }
       ],
-      "hash": "9411e6e6738722ed5c796cc5bf4307bd"
+      "hash": "7365386295ef7de19b83de5a01c66a93"
     },
     {
-      "title": "Agency Information Collection Activities; Submission for OMB Review; Comment Request; Claim Adjudication Process for the Alleged Presence of Pneumoconiosis",
-      "type": "Notice",
-      "abstract": "The Department of Labor (DOL) is submitting this Office of Workers' Compensation Programs (OWCP)-sponsored information collection request (ICR) to the Office of Management and Budget (OMB) for review and approval in accordance with the Paperwork Reduction Act of 1995 (PRA). Public comments on the ICR are invited.",
-      "html_url": "https://www.federalregister.gov/documents/2026/11/16/2026-23298/agency-information-collection-activities-submission-for-omb-review-comment-request-claim",
-      "publication_date": "2026-11-16",
+      "title": "Employee or Independent Contractor Status Under the Fair Labor Standards Act, Family and Medical Leave Act, and Migrant and Seasonal Agricultural Worker Protection Act",
+      "type": "Rule",
+      "abstract": "This final rule rescinds the analysis for determining employee or independent contractor status under the Fair Labor Standards Act (FLSA or Act) set forth in the Department of Labor's (Department) regulations and replaces it with an analysis similar to what it published in a final rule promulgated in 2021, with several modifications and enhancements. In addition, this final rule amends provisions in the Department's regulations implementing the Family and Medical Leave Act (FMLA) and Migrant and Seasonal Agricultural Worker Protection Act (MSPA) to provide that employee or independent contractor status under those laws should be determined using the Department's FLSA analysis, as the FMLA and MSPA both incorporate the FLSA's scope of employment.",
+      "html_url": "https://www.federalregister.gov/documents/2026/11/23/2026-23777/employee-or-independent-contractor-status-under-the-fair-labor-standards-act-family-and-medical",
+      "publication_date": "2026-11-23",
       "agencies": [
         {
           "raw_name": "DEPARTMENT OF LABOR",
@@ -53,16 +53,53 @@
           "json_url": "https://www.federalregister.gov/api/v1/agencies/271",
           "parent_id": null,
           "slug": "labor-department"
+        },
+        {
+          "raw_name": "Wage and Hour Division",
+          "name": "Wage and Hour Division",
+          "id": 524,
+          "url": "https://www.federalregister.gov/agencies/wage-and-hour-division",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/524",
+          "parent_id": 271,
+          "slug": "wage-and-hour-division"
         }
       ],
-      "hash": "b3e69c0f1c91b7046a4ad88b39efe9aa"
+      "hash": "356d6b736aefcee238e3780ad39ffcb5"
     },
     {
-      "title": "Agency Information Collection Activities; Submission for OMB Review; Comment Request; Application for Continuation of Death Benefit for Student",
+      "title": "Chronic Wasting Disease Herd Certification Program Standards",
       "type": "Notice",
-      "abstract": "The Department of Labor (DOL) is submitting this Office of Workers' Compensation Programs (OWCP)-sponsored information collection request (ICR) to the Office of Management and Budget (OMB) for review and approval in accordance with the Paperwork Reduction Act of 1995 (PRA). Public comments on the ICR are invited.",
-      "html_url": "https://www.federalregister.gov/documents/2026/11/16/2026-23297/agency-information-collection-activities-submission-for-omb-review-comment-request-application-for",
-      "publication_date": "2026-11-16",
+      "abstract": "We are extending the comment period for a notice of availability of a revised version of the Chronic Wasting Disease (CWD) Herd Certification Program Standards. The CWD Program Standards provide guidance on how to meet CWD Herd Certification Program and interstate movement requirements. This action will allow interested persons additional time to prepare and submit comments.",
+      "html_url": "https://www.federalregister.gov/documents/2026/11/23/2026-23768/chronic-wasting-disease-herd-certification-program-standards",
+      "publication_date": "2026-11-23",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF AGRICULTURE",
+          "name": "Agriculture Department",
+          "id": 12,
+          "url": "https://www.federalregister.gov/agencies/agriculture-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/12",
+          "parent_id": null,
+          "slug": "agriculture-department"
+        },
+        {
+          "raw_name": "Animal and Plant Health Inspection Service",
+          "name": "Animal and Plant Health Inspection Service",
+          "id": 22,
+          "url": "https://www.federalregister.gov/agencies/animal-and-plant-health-inspection-service",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/22",
+          "parent_id": 12,
+          "slug": "animal-and-plant-health-inspection-service"
+        }
+      ],
+      "hash": "9cb5a0839222e3d9dc0a8739b3728b55"
+    },
+    {
+      "title": "Agency Information Collection Activities; Submission for OMB Review; American Time Use Survey (ATUS) Super Intelligence (SI) Questions",
+      "type": "Notice",
+      "abstract": "The Department of Labor (DOL) is submitting this Bureau of Labor Statistics (BLS)-sponsored information collection request (ICR) to the Office of Management and Budget (OMB) for review and approval in accordance with the Paperwork Reduction Act of 1995 (PRA). Public comments on the ICR are invited.",
+      "html_url": "https://www.federalregister.gov/documents/2026/11/18/2026-23506/agency-information-collection-activities-submission-for-omb-review-american-time-use-survey-atus",
+      "publication_date": "2026-11-18",
       "agencies": [
         {
           "raw_name": "DEPARTMENT OF LABOR",
@@ -72,16 +109,25 @@
           "json_url": "https://www.federalregister.gov/api/v1/agencies/271",
           "parent_id": null,
           "slug": "labor-department"
+        },
+        {
+          "raw_name": "Bureau of Labor Statistics",
+          "name": "Labor Statistics Bureau",
+          "id": 272,
+          "url": "https://www.federalregister.gov/agencies/labor-statistics-bureau",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/272",
+          "parent_id": 271,
+          "slug": "labor-statistics-bureau"
         }
       ],
-      "hash": "6239aa1b35d24d3ebe897c881fea02d6"
+      "hash": "b7b1047ff3b5de1ce3762f3711903a72"
     },
     {
-      "title": "Agency Information Collection Activities; Submission for OMB Review; Comment Request; Administration of the Longshore and Harbor Workers' Compensation Act",
+      "title": "Proposed Extension of Information Collection; BLS Labor Market Information Cooperative Agreement Application Package",
       "type": "Notice",
-      "abstract": "The Department of Labor (DOL) is submitting this Office of Workers' Compensation Programs (OWCP)-sponsored information collection request (ICR) to the Office of Management and Budget (OMB) for review and approval in accordance with the Paperwork Reduction Act of 1995 (PRA). Public comments on the ICR are invited.",
-      "html_url": "https://www.federalregister.gov/documents/2026/11/16/2026-23296/agency-information-collection-activities-submission-for-omb-review-comment-request-administration-of",
-      "publication_date": "2026-11-16",
+      "abstract": "The Department of Labor, as part of its continuing effort to reduce paperwork and respondent burden, conducts a pre-clearance consultation program to provide the general public and Federal agencies with an opportunity to comment on proposed and/or continuing collections of information in accordance with the Paperwork Reduction Act of 1995. This program helps to ensure that requested data can be provided in the desired format, reporting burden (time and financial resources) is minimized, collection instruments are clearly understood, and the impact of collection requirements on respondents can be properly assessed. The Bureau of Labor Statistics (BLS) is soliciting comments concerning the proposed extension of the \"Labor Market Information (LMI) Cooperative Agreement Application Package.\" A copy of the proposed information collection request can be obtained by contacting the individual listed below in the Addresses section of this notice.",
+      "html_url": "https://www.federalregister.gov/documents/2026/11/18/2026-23505/proposed-extension-of-information-collection-bls-labor-market-information-cooperative-agreement",
+      "publication_date": "2026-11-18",
       "agencies": [
         {
           "raw_name": "DEPARTMENT OF LABOR",
@@ -91,16 +137,25 @@
           "json_url": "https://www.federalregister.gov/api/v1/agencies/271",
           "parent_id": null,
           "slug": "labor-department"
+        },
+        {
+          "raw_name": "Bureau of Labor Statistics",
+          "name": "Labor Statistics Bureau",
+          "id": 272,
+          "url": "https://www.federalregister.gov/agencies/labor-statistics-bureau",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/272",
+          "parent_id": 271,
+          "slug": "labor-statistics-bureau"
         }
       ],
-      "hash": "f6b051f415880c595cc1c099e502652b"
+      "hash": "9bd917664d111b77163b579bbb0e9482"
     },
     {
-      "title": "Agency Information Collection Activities; Submission for OMB Review; Comment Request; Request for Information on Earnings, Dual Benefits, Dependents, and Third Party Settlements",
+      "title": "Agency Information Collection Activities; Comment Request; Unemployment Insurance State Quality Service Plan Planning and Reporting Guidelines",
       "type": "Notice",
-      "abstract": "The Department of Labor (DOL) is submitting this Office of Workers' Compensation Programs (OWCP)-sponsored information collection request (ICR) to the Office of Management and Budget (OMB) for review and approval in accordance with the Paperwork Reduction Act of 1995 (PRA). Public comments on the ICR are invited.",
-      "html_url": "https://www.federalregister.gov/documents/2026/11/16/2026-23295/agency-information-collection-activities-submission-for-omb-review-comment-request-request-for",
-      "publication_date": "2026-11-16",
+      "abstract": "The Department of Labor's (DOL) Employment and Training Administration (ETA) is soliciting comments concerning a proposed revision for the authority to conduct the information collection request (ICR) titled, \"Unemployment Insurance (UI) State Quality Service Plan (SQSP) Planning and Reporting Guidelines.\" This comment request is part of continuing Departmental efforts to reduce paperwork and respondent burden in accordance with the Paperwork Reduction Act of 1995 (PRA).",
+      "html_url": "https://www.federalregister.gov/documents/2026/11/18/2026-23504/agency-information-collection-activities-comment-request-unemployment-insurance-state-quality",
+      "publication_date": "2026-11-18",
       "agencies": [
         {
           "raw_name": "DEPARTMENT OF LABOR",
@@ -110,16 +165,25 @@
           "json_url": "https://www.federalregister.gov/api/v1/agencies/271",
           "parent_id": null,
           "slug": "labor-department"
+        },
+        {
+          "raw_name": "Employment and Training Administration",
+          "name": "Employment and Training Administration",
+          "id": 133,
+          "url": "https://www.federalregister.gov/agencies/employment-and-training-administration",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/133",
+          "parent_id": 271,
+          "slug": "employment-and-training-administration"
         }
       ],
-      "hash": "3cbed47e0f19f9d3b7b6ade7d20e23b7"
+      "hash": "12f25ebe1328eebff3cb3ba67e342032"
     },
     {
-      "title": "Proposed Revision of Information Collection; Certification of Medical Necessity",
+      "title": "Proposed Revision of Information Collection; Report of Changes That May Affect Your Black Lung Benefits, CM-929, CM-929P and Quick Costumer Connect Form",
       "type": "Notice",
-      "abstract": "The Department of Labor (DOL) is soliciting comments concerning a proposed extension for the authority to conduct the information collection request (ICR) titled, \"Certificate of Medical Necessity\". This comment request is part of continuing Departmental efforts to reduce paperwork and respondent burden in accordance with the Paperwork Reduction Act of 1995 (PRA).",
-      "html_url": "https://www.federalregister.gov/documents/2026/11/16/2026-23294/proposed-revision-of-information-collection-certification-of-medical-necessity",
-      "publication_date": "2026-11-16",
+      "abstract": "The Department of Labor (DOL) is soliciting comments concerning a proposed extension for the authority to conduct the information collection requests (ICRs) titled, \"Report of Changes that May Affect Your Black Lung Benefits\" (Forms CM-929, CM-929P and Quick Costumer Connect). This comment request is part of continuing Departmental efforts to reduce paperwork and respondent burden in accordance with the Paperwork Reduction Act of 1995 (PRA).",
+      "html_url": "https://www.federalregister.gov/documents/2026/11/18/2026-23503/proposed-revision-of-information-collection-report-of-changes-that-may-affect-your-black-lung",
+      "publication_date": "2026-11-18",
       "agencies": [
         {
           "raw_name": "DEPARTMENT OF LABOR",
@@ -140,14 +204,33 @@
           "slug": "workers-compensation-programs-office"
         }
       ],
-      "hash": "dfbbfa8d4c1cf47e766fa378e60b25c5"
+      "hash": "9eb5032d0b6475be86ac0982a9d0127b"
     },
     {
-      "title": "Agency Information Collection Activities; Comment Request; Quarterly Narrative Progress Report, Employment and Training Supplemental Budget Request Activities",
+      "title": "Agency Information Collection Activities; Submission for OMB Review; Comment Request; Hazardous Waste Operations and Emergency Response (HAZWOPER) Standard",
       "type": "Notice",
-      "abstract": "The Department of Labor's (DOL) Employment and Training Administration (ETA) is soliciting comments concerning a proposed revision for the authority to conduct the information collection request (ICR) titled, \"Quarterly Narrative Progress Report, Employment and Training Supplemental Budget Request Activities.\" This comment request is part of continuing Departmental efforts to reduce paperwork and respondent burden in accordance with the Paperwork Reduction Act of 1995 (PRA).",
-      "html_url": "https://www.federalregister.gov/documents/2026/11/16/2026-23293/agency-information-collection-activities-comment-request-quarterly-narrative-progress-report",
-      "publication_date": "2026-11-16",
+      "abstract": "The Department of Labor (DOL) is submitting this Occupational Safety & Health Administration (OSHA)-sponsored information collection request (ICR) to the Office of Management and Budget (OMB) for review and approval in accordance with the Paperwork Reduction Act of 1995 (PRA). Public comments on the ICR are invited.",
+      "html_url": "https://www.federalregister.gov/documents/2026/11/18/2026-23501/agency-information-collection-activities-submission-for-omb-review-comment-request-hazardous-waste",
+      "publication_date": "2026-11-18",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF LABOR",
+          "name": "Labor Department",
+          "id": 271,
+          "url": "https://www.federalregister.gov/agencies/labor-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/271",
+          "parent_id": null,
+          "slug": "labor-department"
+        }
+      ],
+      "hash": "4a3bb190776385c11abb88cf2d81ba60"
+    },
+    {
+      "title": "Advisory Committee on Construction Safety and Health (ACCSH): Charter Renewal",
+      "type": "Notice",
+      "abstract": "The Secretary of Labor (Secretary) has approved the renewal of the ACCSH charter. The renewed charter will expire two years from its filing date.",
+      "html_url": "https://www.federalregister.gov/documents/2026/11/18/2026-23500/advisory-committee-on-construction-safety-and-health-accsh-charter-renewal",
+      "publication_date": "2026-11-18",
       "agencies": [
         {
           "raw_name": "DEPARTMENT OF LABOR",
@@ -159,23 +242,23 @@
           "slug": "labor-department"
         },
         {
-          "raw_name": "Employment and Training Administration",
-          "name": "Employment and Training Administration",
-          "id": 133,
-          "url": "https://www.federalregister.gov/agencies/employment-and-training-administration",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/133",
+          "raw_name": "Occupational Safety and Health Administration",
+          "name": "Occupational Safety and Health Administration",
+          "id": 386,
+          "url": "https://www.federalregister.gov/agencies/occupational-safety-and-health-administration",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/386",
           "parent_id": 271,
-          "slug": "employment-and-training-administration"
+          "slug": "occupational-safety-and-health-administration"
         }
       ],
-      "hash": "a6021c8328dc5fb0717b23e7c1b267c9"
+      "hash": "caa1be181790bb6141ee579b833eb517"
     },
     {
-      "title": "Agency Information Collection Activities; Comment Request; Workforce Innovation and Opportunity Act Joint Quarterly Narrative Report",
+      "title": "Intertek Testing Services NA, Inc.: Applications for Expansion of Recognition",
       "type": "Notice",
-      "abstract": "The Department of Labor's (DOL) Employment and Training Administration (ETA) is soliciting comments concerning a proposed revision for the authority to conduct the information collection request (ICR) titled, \"Workforce Innovation and Opportunity Act Joint Quarterly Narrative Report.\" This comment request is part of continuing Departmental efforts to reduce paperwork and respondent burden in accordance with the Paperwork Reduction Act of 1995 (PRA).",
-      "html_url": "https://www.federalregister.gov/documents/2026/11/16/2026-23292/agency-information-collection-activities-comment-request-workforce-innovation-and-opportunity-act",
-      "publication_date": "2026-11-16",
+      "abstract": "In this notice, OSHA announces the applications of Intertek Testing Services NA, Inc. (ITSNA), for expansion of the scope of recognition as a Nationally Recognized Testing Laboratory (NRTL) and presents the agency's preliminary finding to grant the applications. ITSNA requests the addition of three test standards to the NRTL scope of recognition.",
+      "html_url": "https://www.federalregister.gov/documents/2026/11/18/2026-23499/intertek-testing-services-na-inc-applications-for-expansion-of-recognition",
+      "publication_date": "2026-11-18",
       "agencies": [
         {
           "raw_name": "DEPARTMENT OF LABOR",
@@ -187,51 +270,412 @@
           "slug": "labor-department"
         },
         {
-          "raw_name": "Employment and Training Administration",
-          "name": "Employment and Training Administration",
-          "id": 133,
-          "url": "https://www.federalregister.gov/agencies/employment-and-training-administration",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/133",
+          "raw_name": "Occupational Safety and Health Administration",
+          "name": "Occupational Safety and Health Administration",
+          "id": 386,
+          "url": "https://www.federalregister.gov/agencies/occupational-safety-and-health-administration",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/386",
           "parent_id": 271,
-          "slug": "employment-and-training-administration"
+          "slug": "occupational-safety-and-health-administration"
         }
       ],
-      "hash": "0f3ba49fc1e69db4fca1e69a74898df6"
+      "hash": "1c62161063dd13d37531bfdc94f23dff"
     },
     {
-      "title": "Horse Protection",
+      "title": "Agency Information Collection Activities; Submission for OMB Review; Comment Request; Homeless Veterans' Reintegration Program Grant Recipient Reporting",
+      "type": "Notice",
+      "abstract": "The Department of Labor (DOL) is submitting this Veterans' Employment and Training Service (VETS)-sponsored information collection request (ICR) to the Office of Management and Budget (OMB) for review and approval in accordance with the Paperwork Reduction Act of 1995 (PRA). Public comments on the ICR are invited.",
+      "html_url": "https://www.federalregister.gov/documents/2026/11/18/2026-23498/agency-information-collection-activities-submission-for-omb-review-comment-request-homeless-veterans",
+      "publication_date": "2026-11-18",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF LABOR",
+          "name": "Labor Department",
+          "id": 271,
+          "url": "https://www.federalregister.gov/agencies/labor-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/271",
+          "parent_id": null,
+          "slug": "labor-department"
+        }
+      ],
+      "hash": "2bcb52ff2cfcd5f45b5f3233def828df"
+    },
+    {
+      "title": "Agency Information Collection Activities; Submission for OMB Review; Comment Request; Notice of Issuance of Insurance Policy",
+      "type": "Notice",
+      "abstract": "The Department of Labor (DOL) is submitting this Office of Workers' Compensation Programs (OWCP)-sponsored information collection request (ICR) to the Office of Management and Budget (OMB) for review and approval in accordance with the Paperwork Reduction Act of 1995 (PRA). Public comments on the ICR are invited.",
+      "html_url": "https://www.federalregister.gov/documents/2026/11/18/2026-23497/agency-information-collection-activities-submission-for-omb-review-comment-request-notice-of",
+      "publication_date": "2026-11-18",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF LABOR",
+          "name": "Labor Department",
+          "id": 271,
+          "url": "https://www.federalregister.gov/agencies/labor-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/271",
+          "parent_id": null,
+          "slug": "labor-department"
+        }
+      ],
+      "hash": "77fff6f6203a4d8756183b99ff2980ba"
+    },
+    {
+      "title": "Proposed Extension of Information Collection; Occupational Safety and Health Statistics (OSHS) Cooperative Agreement (CA)Application Package",
+      "type": "Notice",
+      "abstract": "The Department of Labor, as part of its continuing effort to reduce paperwork and respondent burden, conducts a pre-clearance consultation program to provide the general public and Federal agencies with an opportunity to comment on proposed and/or continuing collections of information in accordance with the Paperwork Reduction Act of 1995. This program helps to ensure that requested data can be provided in the desired format, reporting burden (time and financial resources) is minimized, collection instruments are clearly understood, and the impact of collection requirements on respondents can be properly assessed. The Bureau of Labor Statistics (BLS) is soliciting comments concerning the proposed extension of the \"BLS Occupational Safety and Health Statistics (OSHS) Cooperative Agreement Application Package.\" A copy of the proposed information collection request can be obtained by contacting the individual listed below in the ADDRESSES section of this notice.",
+      "html_url": "https://www.federalregister.gov/documents/2026/11/18/2026-23496/proposed-extension-of-information-collection-occupational-safety-and-health-statistics-oshs",
+      "publication_date": "2026-11-18",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF LABOR",
+          "name": "Labor Department",
+          "id": 271,
+          "url": "https://www.federalregister.gov/agencies/labor-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/271",
+          "parent_id": null,
+          "slug": "labor-department"
+        },
+        {
+          "raw_name": "Bureau of Labor Statistics",
+          "name": "Labor Statistics Bureau",
+          "id": 272,
+          "url": "https://www.federalregister.gov/agencies/labor-statistics-bureau",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/272",
+          "parent_id": 271,
+          "slug": "labor-statistics-bureau"
+        }
+      ],
+      "hash": "c981f48c63a8e09d18fc1da8936886f0"
+    },
+    {
+      "title": "Agency Information Collection Activities; Submission for OMB Review; Comment Request; Logging Operations Standard",
+      "type": "Notice",
+      "abstract": "The Department of Labor (DOL) is submitting this Occupational Safety & Health Administration (OSHA)-sponsored information collection request (ICR) to the Office of Management and Budget (OMB) for review and approval in accordance with the Paperwork Reduction Act of 1995 (PRA). Public comments on the ICR are invited.",
+      "html_url": "https://www.federalregister.gov/documents/2026/11/18/2026-23495/agency-information-collection-activities-submission-for-omb-review-comment-request-logging",
+      "publication_date": "2026-11-18",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF LABOR",
+          "name": "Labor Department",
+          "id": 271,
+          "url": "https://www.federalregister.gov/agencies/labor-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/271",
+          "parent_id": null,
+          "slug": "labor-department"
+        }
+      ],
+      "hash": "010c43908ec44e0eb1dfe19e3816d32f"
+    },
+    {
+      "title": "Proposed Revision of Information Collection: Rehabilitation Action Report; OMB Control No. 1240-0008",
+      "type": "Notice",
+      "abstract": "The Department of Labor, as part of its continuing effort to reduce paperwork and respondent burden, conducts a pre-clearance request for comment to provide the general public and Federal agencies with an opportunity to comment on proposed collections of information in accordance with the Paperwork Reduction Act of 1995. This request helps to ensure that: requested data can be provided in the desired format; reporting burden (time and financial resources) is minimized; collection instruments are clearly understood; and the impact of collection requirements on respondents can be properly assessed. Currently, the Office of Workers' Compensation Programs (OWCP) is soliciting comments on the information collection for the OWCP-44, Rehabilitation Action Report.",
+      "html_url": "https://www.federalregister.gov/documents/2026/11/18/2026-23494/proposed-revision-of-information-collection-rehabilitation-action-report-omb-control-no-1240-0008",
+      "publication_date": "2026-11-18",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF LABOR",
+          "name": "Labor Department",
+          "id": 271,
+          "url": "https://www.federalregister.gov/agencies/labor-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/271",
+          "parent_id": null,
+          "slug": "labor-department"
+        },
+        {
+          "raw_name": "Office of Workers' Compensation Programs",
+          "name": "Workers' Compensation Programs Office",
+          "id": 530,
+          "url": "https://www.federalregister.gov/agencies/workers-compensation-programs-office",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/530",
+          "parent_id": 271,
+          "slug": "workers-compensation-programs-office"
+        }
+      ],
+      "hash": "4d465fdb14227a7f4f62b4591b0af866"
+    },
+    {
+      "title": "Agency Information Collection Activities; Submission for OMB Review; Comment Request; Registration for Public Data Service",
+      "type": "Notice",
+      "abstract": "The Department of Labor (DOL) is submitting this Chief Evaluation Office (CEO)-sponsored information collection request (ICR) to the Office of Management and Budget (OMB) for review and approval in accordance with the Paperwork Reduction Act of 1995 (PRA). Public comments on the ICR are invited.",
+      "html_url": "https://www.federalregister.gov/documents/2026/11/18/2026-23493/agency-information-collection-activities-submission-for-omb-review-comment-request-registration-for",
+      "publication_date": "2026-11-18",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF LABOR",
+          "name": "Labor Department",
+          "id": 271,
+          "url": "https://www.federalregister.gov/agencies/labor-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/271",
+          "parent_id": null,
+          "slug": "labor-department"
+        }
+      ],
+      "hash": "9ef73996bf7e2429968f32b97c2265d5"
+    },
+    {
+      "title": "TUV SUD America, Inc.: Applications for Expansion of Recognition",
+      "type": "Notice",
+      "abstract": "In this notice, OSHA announces the applications of TUV SUD America, Inc. for expansion of the scope of recognition as a Nationally Recognized Testing Laboratory (NRTL) and presents the agency's preliminary finding to grant the application.",
+      "html_url": "https://www.federalregister.gov/documents/2026/11/18/2026-23492/tuv-sud-america-inc-applications-for-expansion-of-recognition",
+      "publication_date": "2026-11-18",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF LABOR",
+          "name": "Labor Department",
+          "id": 271,
+          "url": "https://www.federalregister.gov/agencies/labor-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/271",
+          "parent_id": null,
+          "slug": "labor-department"
+        },
+        {
+          "raw_name": "Occupational Safety and Health Administration",
+          "name": "Occupational Safety and Health Administration",
+          "id": 386,
+          "url": "https://www.federalregister.gov/agencies/occupational-safety-and-health-administration",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/386",
+          "parent_id": 271,
+          "slug": "occupational-safety-and-health-administration"
+        }
+      ],
+      "hash": "6a8b4a91573f77b3b01fc1a0b1e5fee5"
+    },
+    {
+      "title": "The Hazard Communication Standard; Extension of the Office of Management and Budget's Approval of Information Collection (Paperwork) Requirements",
+      "type": "Notice",
+      "abstract": "OSHA solicits public comments concerning the proposal to extend the Office of Management and Budget's (OMB) approval of the information collection requirements specified in the Hazard Communication Standard.",
+      "html_url": "https://www.federalregister.gov/documents/2026/11/18/2026-23491/the-hazard-communication-standard-extension-of-the-office-of-management-and-budgets-approval-of",
+      "publication_date": "2026-11-18",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF LABOR",
+          "name": "Labor Department",
+          "id": 271,
+          "url": "https://www.federalregister.gov/agencies/labor-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/271",
+          "parent_id": null,
+          "slug": "labor-department"
+        },
+        {
+          "raw_name": "Occupational Safety and Health Administration",
+          "name": "Occupational Safety and Health Administration",
+          "id": 386,
+          "url": "https://www.federalregister.gov/agencies/occupational-safety-and-health-administration",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/386",
+          "parent_id": 271,
+          "slug": "occupational-safety-and-health-administration"
+        }
+      ],
+      "hash": "d817ac6a9a8106b5ec61387aa3b98470"
+    },
+    {
+      "title": "Proposed Extension of Information Collection; Department of Labor Generic Clearance for Outreach Activities",
+      "type": "Notice",
+      "abstract": "The Department of Labor (DOL), as part of its continuing effort to reduce paperwork and respondent burden, conducts a pre- clearance request for comment to provide the public and Federal agencies with an opportunity to comment on proposed collections of information in accordance with the Paperwork Reduction Act of 1995 (PRA). This request helps to ensure that: requested data can be provided in the desired format; reporting burden (time and financial resources) is minimized; collection instruments are clearly understood; and the impact of collection requirements on respondents can be properly assessed. Currently, the Office of the Assistant Secretary for Administration and Management (OASAM) is soliciting comments on the information collection for the Department of Labor Generic Clearance for Outreach Activities.",
+      "html_url": "https://www.federalregister.gov/documents/2026/11/18/2026-23490/proposed-extension-of-information-collection-department-of-labor-generic-clearance-for-outreach",
+      "publication_date": "2026-11-18",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF LABOR",
+          "name": "Labor Department",
+          "id": 271,
+          "url": "https://www.federalregister.gov/agencies/labor-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/271",
+          "parent_id": null,
+          "slug": "labor-department"
+        },
+        {
+          "raw_name": "Office of the Assistant Secretary for Administration and Management"
+        }
+      ],
+      "hash": "29a1634aef075b11b0edd89212f9f992"
+    },
+    {
+      "title": "Agency Information Collection Activities; Submission for OMB Review; Comment Request; Safety Standards for Underground Coal Mine Ventilation-Belt Entry Used as an Intake Air Course To Ventilate Working Sections and Areas Where Mechanized Mining Equipment Is Being Installed or Removed",
+      "type": "Notice",
+      "abstract": "The Department of Labor (DOL) is submitting this Mine Safety & Health Administration (MSHA)-sponsored information collection request (ICR) to the Office of Management and Budget (OMB) for review and approval in accordance with the Paperwork Reduction Act of 1995 (PRA). Public comments on the ICR are invited.",
+      "html_url": "https://www.federalregister.gov/documents/2026/11/18/2026-23489/agency-information-collection-activities-submission-for-omb-review-comment-request-safety-standards",
+      "publication_date": "2026-11-18",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF LABOR",
+          "name": "Labor Department",
+          "id": 271,
+          "url": "https://www.federalregister.gov/agencies/labor-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/271",
+          "parent_id": null,
+          "slug": "labor-department"
+        }
+      ],
+      "hash": "0267a7bb2de1f2084b1abb00be65e455"
+    },
+    {
+      "title": "Correction; Job Corps Health Questionnaire (OMB No. 1205-0033)",
+      "type": "Notice",
+      "abstract": "This is a correction of a notice published October 16, 2026 (91 FR 65786) which in error referenced OMB No. 1205-0149 instead of 1205-0033. The OMB will consider all written comments that the agency receives on or before November 16, 2026.",
+      "html_url": "https://www.federalregister.gov/documents/2026/11/18/2026-23488/correction-job-corps-health-questionnaire-omb-no-1205-0033",
+      "publication_date": "2026-11-18",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF LABOR",
+          "name": "Labor Department",
+          "id": 271,
+          "url": "https://www.federalregister.gov/agencies/labor-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/271",
+          "parent_id": null,
+          "slug": "labor-department"
+        }
+      ],
+      "hash": "af60a327bb2aa4112b861a13c61aee43"
+    },
+    {
+      "title": "Proposed Information Collection: Office of Disability Employment Policy Quick Turnaround Surveys",
+      "type": "Notice",
+      "abstract": "The Department of Labor, as part of its continuing effort to reduce paperwork and respondent burden, conducts a pre-clearance request for comment to provide the general public and Federal agencies with an opportunity to comment on proposed collections of information in accordance with the Paperwork Reduction Act of 1995. This request helps to ensure that: requested data can be provided in the desired format; reporting burden (time and financial resources) is minimized; collection instruments are clearly understood; and the impact of collection requirements on respondents can be properly assessed. Currently, the Office of Disability Employment Policy, Department of Labor, ODEP is soliciting comments on the information collection for Office of Disability Employment Policy Quick Turnaround Surveys.",
+      "html_url": "https://www.federalregister.gov/documents/2026/11/18/2026-23487/proposed-information-collection-office-of-disability-employment-policy-quick-turnaround-surveys",
+      "publication_date": "2026-11-18",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF LABOR",
+          "name": "Labor Department",
+          "id": 271,
+          "url": "https://www.federalregister.gov/agencies/labor-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/271",
+          "parent_id": null,
+          "slug": "labor-department"
+        },
+        {
+          "raw_name": "Office of Disability Employment Policy",
+          "name": "Disability Employment Policy Office",
+          "id": 115,
+          "url": "https://www.federalregister.gov/agencies/disability-employment-policy-office",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/115",
+          "parent_id": 271,
+          "slug": "disability-employment-policy-office"
+        }
+      ],
+      "hash": "d34f608b328ac18d2250862805c0ffd0"
+    },
+    {
+      "title": "Electric Power Generation, Transmission, and Distribution Standards for Construction and General Industry and Electrical Protective Equipment Standards for Construction and General Industry; Extension of the Office of Management and Budget's (OMB) Approval of Information Collection (Paperwork) Requirements",
+      "type": "Notice",
+      "abstract": "OSHA solicits public comments concerning the proposal to extend the Office of Management and Budget's (OMB) approval of the information collection requirements specified in the Electric Power Generation, Transmission, and Distribution Standards for Construction and General Industry and Electrical Protective Equipment Standards for Construction and General Industry.",
+      "html_url": "https://www.federalregister.gov/documents/2026/11/18/2026-23486/electric-power-generation-transmission-and-distribution-standards-for-construction-and-general",
+      "publication_date": "2026-11-18",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF LABOR",
+          "name": "Labor Department",
+          "id": 271,
+          "url": "https://www.federalregister.gov/agencies/labor-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/271",
+          "parent_id": null,
+          "slug": "labor-department"
+        },
+        {
+          "raw_name": "Occupational Safety and Health Administration",
+          "name": "Occupational Safety and Health Administration",
+          "id": 386,
+          "url": "https://www.federalregister.gov/agencies/occupational-safety-and-health-administration",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/386",
+          "parent_id": 271,
+          "slug": "occupational-safety-and-health-administration"
+        }
+      ],
+      "hash": "13d2177724756b8c6b40c42b1fb456b3"
+    },
+    {
+      "title": "Proposed Revision of Information Collection; Local Area Unemployment Statistics Program",
+      "type": "Notice",
+      "abstract": "The Department of Labor, as part of its continuing effort to reduce paperwork and respondent burden, conducts a pre-clearance consultation program to provide the general public and Federal agencies with an opportunity to comment on proposed and/or continuing collections of information in accordance with the Paperwork Reduction Act of 1995. This program helps to ensure that requested data can be provided in the desired format, reporting burden (time and financial resources) is minimized, collection instruments are clearly understood, and the impact of collection requirements on respondents can be properly assessed. The Bureau of Labor Statistics (BLS) is soliciting comments concerning the proposed revision of the \"Local Area Unemployment Statistics (LAUS) Program.\" A copy of the proposed information collection request can be obtained by contacting the individual listed below in the ADDRESSES section of this notice.",
+      "html_url": "https://www.federalregister.gov/documents/2026/11/18/2026-23485/proposed-revision-of-information-collection-local-area-unemployment-statistics-program",
+      "publication_date": "2026-11-18",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF LABOR",
+          "name": "Labor Department",
+          "id": 271,
+          "url": "https://www.federalregister.gov/agencies/labor-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/271",
+          "parent_id": null,
+          "slug": "labor-department"
+        },
+        {
+          "raw_name": "Bureau of Labor Statistics",
+          "name": "Labor Statistics Bureau",
+          "id": 272,
+          "url": "https://www.federalregister.gov/agencies/labor-statistics-bureau",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/272",
+          "parent_id": 271,
+          "slug": "labor-statistics-bureau"
+        }
+      ],
+      "hash": "a985e23b408138483fb0584714b4b72d"
+    },
+    {
+      "title": "Agency Information Collection Activities; Submission for OMB Review; Comment Request; Certification of Funeral Expenses Under the Longshore and Harbor Workers' Compensation Act",
+      "type": "Notice",
+      "abstract": "The Department of Labor (DOL) is submitting this Office of Workers' Compensation Programs (OWCP)-sponsored information collection request (ICR) to the Office of Management and Budget (OMB) for review and approval in accordance with the Paperwork Reduction Act of 1995 (PRA). Public comments on the ICR are invited.",
+      "html_url": "https://www.federalregister.gov/documents/2026/11/18/2026-23484/agency-information-collection-activities-submission-for-omb-review-comment-request-certification-of",
+      "publication_date": "2026-11-18",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF LABOR",
+          "name": "Labor Department",
+          "id": 271,
+          "url": "https://www.federalregister.gov/agencies/labor-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/271",
+          "parent_id": null,
+          "slug": "labor-department"
+        }
+      ],
+      "hash": "beba8f708badf55f6a8dbd0bdb8d5f28"
+    },
+    {
+      "title": "Agency Information Collection Activities; Submission for OMB Review; Comment Request; Quick-Turnaround Surveys and Site Visits",
+      "type": "Notice",
+      "abstract": "The Department of Labor (DOL) is submitting this Employment and Training Administration (ETA)-sponsored information collection request (ICR) to the Office of Management and Budget (OMB) for review and approval in accordance with the Paperwork Reduction Act of 1995 (PRA). Public comments on the ICR are invited.",
+      "html_url": "https://www.federalregister.gov/documents/2026/11/18/2026-23483/agency-information-collection-activities-submission-for-omb-review-comment-request-quick-turnaround",
+      "publication_date": "2026-11-18",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF LABOR",
+          "name": "Labor Department",
+          "id": 271,
+          "url": "https://www.federalregister.gov/agencies/labor-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/271",
+          "parent_id": null,
+          "slug": "labor-department"
+        }
+      ],
+      "hash": "15e5792a2d03f17e29e790c48d0e4b5b"
+    },
+    {
+      "title": "Agency Information Collection Activities; Submission for OMB Review; Comment Request; Ethylene Oxide Standard",
+      "type": "Notice",
+      "abstract": "The Department of Labor (DOL) is submitting this Occupational Safety & Health Administration (OSHA)-sponsored information collection request (ICR) to the Office of Management and Budget (OMB) for review and approval in accordance with the Paperwork Reduction Act of 1995 (PRA). Public comments on the ICR are invited.",
+      "html_url": "https://www.federalregister.gov/documents/2026/11/18/2026-23482/agency-information-collection-activities-submission-for-omb-review-comment-request-ethylene-oxide",
+      "publication_date": "2026-11-18",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF LABOR",
+          "name": "Labor Department",
+          "id": 271,
+          "url": "https://www.federalregister.gov/agencies/labor-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/271",
+          "parent_id": null,
+          "slug": "labor-department"
+        }
+      ],
+      "hash": "97fa75e8493550da78d55f23091aaa4e"
+    },
+    {
+      "title": "Proposed QPAM Re-Eligibility Options After Disqualification (QROAD) Class Prohibited Transaction Exemption",
       "type": "Proposed Rule",
-      "abstract": "On May 8, 2024, the Animal and Plant Health Inspection Service (APHIS) of the United States Department of Agriculture published in the Federal Register a final rule that amended the regulations promulgated under the Horse Protection Act (the May 2024 Horse Protection final rule). APHIS is proposing to remove the provisions of the May 2024 Horse Protection final rule that have been vacated by court order and proposing to withdraw the remaining non-vacated provisions of the May 2024 Horse Protection final rule to ensure that the regulations afford due process and better align with the Act. APHIS is also proposing to amend the regulations by revising, among other things, the certification requirements for training and licensing of designated qualified persons (DQPs); enhancing DQP inspection procedures and the process for appealing APHIS inspections before any possible disqualification by management; and clarifying that if a horse is determined to be sore, it is disqualified from participating in the class in which the inspection took place and not the entire event.",
-      "html_url": "https://www.federalregister.gov/documents/2026/11/13/2026-23086/horse-protection",
-      "publication_date": "2026-11-13",
-      "agencies": [
-        {
-          "raw_name": "DEPARTMENT OF AGRICULTURE",
-          "name": "Agriculture Department",
-          "id": 12,
-          "url": "https://www.federalregister.gov/agencies/agriculture-department",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/12",
-          "parent_id": null,
-          "slug": "agriculture-department"
-        },
-        {
-          "raw_name": "Animal and Plant Health Inspection Service",
-          "name": "Animal and Plant Health Inspection Service",
-          "id": 22,
-          "url": "https://www.federalregister.gov/agencies/animal-and-plant-health-inspection-service",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/22",
-          "parent_id": 12,
-          "slug": "animal-and-plant-health-inspection-service"
-        }
-      ],
-      "hash": "c91f63c86d4d26380eee7c707d551584"
-    },
-    {
-      "title": "Mining of Pillars",
-      "type": "Rule",
-      "abstract": "MSHA is eliminating outdated requirements for the final mining of pillars from MSHA's regulations. These requirements are being removed because the practice of final mining of pillars with one mine opening is no longer used in the mining industry due to safety concerns.",
-      "html_url": "https://www.federalregister.gov/documents/2026/11/12/2026-23053/mining-of-pillars",
-      "publication_date": "2026-11-12",
+      "abstract": "This document gives notice of a proposed class prohibited transaction exemption (PTE). This proposed QROAD class PTE (Proposed QROAD Class Exemption) would allow certain qualified professional asset managers (QPAMs) to continue relying on PTE 84-14, known as the QPAM Class Exemption, even after an event that would otherwise make them ineligible under Section I(g) of that exemption. To use this alternative path, the QPAM must comply with the protective conditions in this Proposed QROAD Class Exemption, if granted. This proposal does not change any fiduciary duties under ERISA section 404 or expand the relief available under the QPAM Class Exemption.",
+      "html_url": "https://www.federalregister.gov/documents/2026/11/18/2026-23465/proposed-qpam-re-eligibility-options-after-disqualification-qroad-class-prohibited-transaction",
+      "publication_date": "2026-11-18",
       "agencies": [
         {
           "raw_name": "DEPARTMENT OF LABOR",
@@ -243,135 +687,23 @@
           "slug": "labor-department"
         },
         {
-          "raw_name": "Mine Safety and Health Administration",
-          "name": "Mine Safety and Health Administration",
-          "id": 288,
-          "url": "https://www.federalregister.gov/agencies/mine-safety-and-health-administration",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/288",
+          "raw_name": "Employee Benefits Security Administration",
+          "name": "Employee Benefits Security Administration",
+          "id": 131,
+          "url": "https://www.federalregister.gov/agencies/employee-benefits-security-administration",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/131",
           "parent_id": 271,
-          "slug": "mine-safety-and-health-administration"
+          "slug": "employee-benefits-security-administration"
         }
       ],
-      "hash": "60604b759bd03ad4f6b7693969dbb944"
-    },
-    {
-      "title": "Electrical Equipment for Coal Seams Above the Water Table",
-      "type": "Rule",
-      "abstract": "MSHA is removing requirements for the use of permissible electric face equipment in coal seams above the water table. These requirements are being removed from MSHA's regulations because all coal mines are now considered gassy, regardless of location relative to the water table.",
-      "html_url": "https://www.federalregister.gov/documents/2026/11/12/2026-23052/electrical-equipment-for-coal-seams-above-the-water-table",
-      "publication_date": "2026-11-12",
-      "agencies": [
-        {
-          "raw_name": "DEPARTMENT OF LABOR",
-          "name": "Labor Department",
-          "id": 271,
-          "url": "https://www.federalregister.gov/agencies/labor-department",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/271",
-          "parent_id": null,
-          "slug": "labor-department"
-        },
-        {
-          "raw_name": "Mine Safety and Health Administration",
-          "name": "Mine Safety and Health Administration",
-          "id": 288,
-          "url": "https://www.federalregister.gov/agencies/mine-safety-and-health-administration",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/288",
-          "parent_id": 271,
-          "slug": "mine-safety-and-health-administration"
-        }
-      ],
-      "hash": "2012fa1a08216949dfe0b87d45a48bed"
-    },
-    {
-      "title": "Improving and Eliminating Regulations; Installation of Foam Generator Systems in Underground Coal Mines",
-      "type": "Rule",
-      "abstract": "MSHA is removing outdated requirements regarding the installation of foam generator systems located in underground coal mines. These requirements are being removed from MSHA's regulations because they are no longer applicable.",
-      "html_url": "https://www.federalregister.gov/documents/2026/11/12/2026-23051/improving-and-eliminating-regulations-installation-of-foam-generator-systems-in-underground-coal",
-      "publication_date": "2026-11-12",
-      "agencies": [
-        {
-          "raw_name": "DEPARTMENT OF LABOR",
-          "name": "Labor Department",
-          "id": 271,
-          "url": "https://www.federalregister.gov/agencies/labor-department",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/271",
-          "parent_id": null,
-          "slug": "labor-department"
-        },
-        {
-          "raw_name": "Mine Safety and Health Administration",
-          "name": "Mine Safety and Health Administration",
-          "id": 288,
-          "url": "https://www.federalregister.gov/agencies/mine-safety-and-health-administration",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/288",
-          "parent_id": 271,
-          "slug": "mine-safety-and-health-administration"
-        }
-      ],
-      "hash": "a022bbdd2278b7110cb4126727da3480"
-    },
-    {
-      "title": "Improving and Eliminating Regulations; Limit on Exposure to Diesel Particulate Matter in Underground Metal and Nonmetal Mines",
-      "type": "Rule",
-      "abstract": "MSHA is eliminating outdated requirements for diesel particulate matter (DPM) personal exposure limits for underground metal and nonmetal (MNM) mines. These requirements are being removed from MSHA's regulations because they contain outdated effective dates and exposure limits that are no longer applicable.",
-      "html_url": "https://www.federalregister.gov/documents/2026/11/12/2026-23050/improving-and-eliminating-regulations-limit-on-exposure-to-diesel-particulate-matter-in-underground",
-      "publication_date": "2026-11-12",
-      "agencies": [
-        {
-          "raw_name": "DEPARTMENT OF LABOR",
-          "name": "Labor Department",
-          "id": 271,
-          "url": "https://www.federalregister.gov/agencies/labor-department",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/271",
-          "parent_id": null,
-          "slug": "labor-department"
-        },
-        {
-          "raw_name": "Mine Safety and Health Administration",
-          "name": "Mine Safety and Health Administration",
-          "id": 288,
-          "url": "https://www.federalregister.gov/agencies/mine-safety-and-health-administration",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/288",
-          "parent_id": 271,
-          "slug": "mine-safety-and-health-administration"
-        }
-      ],
-      "hash": "67af81144636509b2c2e426c4fde897b"
-    },
-    {
-      "title": "Improving and Eliminating Regulations; Permissible Lamps in Underground Coal Mines",
-      "type": "Rule",
-      "abstract": "MSHA is removing duplicative requirements for electric cap lamps and other electric lamps in underground coal mines. This provision is being removed from MSHA's regulations because it is a duplicative provision and its removal will not reduce the protections afforded to miners.",
-      "html_url": "https://www.federalregister.gov/documents/2026/11/12/2026-23049/improving-and-eliminating-regulations-permissible-lamps-in-underground-coal-mines",
-      "publication_date": "2026-11-12",
-      "agencies": [
-        {
-          "raw_name": "DEPARTMENT OF LABOR",
-          "name": "Labor Department",
-          "id": 271,
-          "url": "https://www.federalregister.gov/agencies/labor-department",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/271",
-          "parent_id": null,
-          "slug": "labor-department"
-        },
-        {
-          "raw_name": "Mine Safety and Health Administration",
-          "name": "Mine Safety and Health Administration",
-          "id": 288,
-          "url": "https://www.federalregister.gov/agencies/mine-safety-and-health-administration",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/288",
-          "parent_id": 271,
-          "slug": "mine-safety-and-health-administration"
-        }
-      ],
-      "hash": "f103ada40281faf92f142f1a4ad9b243"
+      "hash": "7ec45b9a5d05ebcbab72e6b76ba17283"
     },
     {
       "title": "Respirable Crystalline Silica and Respiratory Protection",
       "type": "Proposed Rule",
-      "abstract": "This proposed rule clarifies and modifies provisions of the respirable crystalline silica and respiratory protection standards that were established in MSHA's 2024 final rule titled \"Lowering Miners' Exposure to Respirable Crystalline Silica and Improving Respiratory Protection.\" The changes provide clarity and make improvements to the requirements for methods of compliance, exposure monitoring, respiratory protection, medical surveillance, and recordkeeping while maintaining strong protection of miners. The proposal also includes related conforming amendments.",
-      "html_url": "https://www.federalregister.gov/documents/2026/11/12/2026-23048/respirable-crystalline-silica-and-respiratory-protection",
-      "publication_date": "2026-11-12",
+      "abstract": "The Mine Safety and Health Administration (MSHA) is correcting an error in the \"Respirable Crystalline Silica and Respiratory Protection\" proposed rule that was published in the Federal Register on November 12, 2026. The proposed rule clarifies and modifies provisions of MSHA's respirable crystalline silica and respiratory protection standards.",
+      "html_url": "https://www.federalregister.gov/documents/2026/11/17/2026-23390/respirable-crystalline-silica-and-respiratory-protection",
+      "publication_date": "2026-11-17",
       "agencies": [
         {
           "raw_name": "DEPARTMENT OF LABOR",
@@ -392,42 +724,14 @@
           "slug": "mine-safety-and-health-administration"
         }
       ],
-      "hash": "747baad7b209bfbb2c99bad0fcaf006a"
+      "hash": "149f5e2380709115c5a47cc47a2a5581"
     },
     {
-      "title": "Mozza Foods, Inc.: Availability of a Petition for a Determination of Nonregulated Status and Draft Plant Pest Risk Assessment for MF1786-1 Soybean (Glycine max) Expressing Casein Proteins",
-      "type": "Notice",
-      "abstract": "We are advising the public that the Animal and Plant Health Inspection Service has received a petition from Mozza Foods, Inc. seeking a determination of nonregulated status for MF1786-1 Soybean (Glycine max) which has been developed using genetic engineering to express the bovine alpha S1, beta and kappa casein proteins and the FAM20C kinase in its seeds, and to reduce the level of soybean glycinin proteins in seeds. We are making the petition and draft plant pest risk assessment available for public review and comment.",
-      "html_url": "https://www.federalregister.gov/documents/2026/11/12/2026-23015/mozza-foods-inc-availability-of-a-petition-for-a-determination-of-nonregulated-status-and-draft",
-      "publication_date": "2026-11-12",
-      "agencies": [
-        {
-          "raw_name": "DEPARTMENT OF AGRICULTURE",
-          "name": "Agriculture Department",
-          "id": 12,
-          "url": "https://www.federalregister.gov/agencies/agriculture-department",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/12",
-          "parent_id": null,
-          "slug": "agriculture-department"
-        },
-        {
-          "raw_name": "Animal and Plant Health Inspection Service",
-          "name": "Animal and Plant Health Inspection Service",
-          "id": 22,
-          "url": "https://www.federalregister.gov/agencies/animal-and-plant-health-inspection-service",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/22",
-          "parent_id": 12,
-          "slug": "animal-and-plant-health-inspection-service"
-        }
-      ],
-      "hash": "5cb0aff771bf9574bdf8d8c84ee2f734"
-    },
-    {
-      "title": "Unemployment Insurance Program National Minimum Weekly Work Search Requirements",
+      "title": "Modernizing the Labor Market Test and Improving Protections for U.S. Workers in the PERM Immigrant Visa Program",
       "type": "Proposed Rule",
-      "abstract": "The U.S. Department of Labor (Department), through the Employment and Training Administration (ETA), is proposing to amend 20 CFR part 604 both to reflect a 2012 update in Federal law in which Congress, by amending section 303(a) of the Social Security Act (SSA), established a Federal work search requirement; and to establish a national minimum weekly work search requirement standard for the Federal-State unemployment compensation (UC) program. This proposed rule would mandate, among other things, that States require individuals claiming UC to complete at least five qualifying work search activities or, where applicable, meet State-adopted points-based system requirements amounting to five qualifying activities or satisfy equivalent labor force attachment criteria, each week for which UC is claimed; that individuals report their work search activities as part of their certification process prior to payment being issued; and that State law allow for certain qualifying work search activities beyond simply employer contacts. This action is necessary to reduce inconsistencies beyond those created by local labor markets in State- level requirements for individuals to actively seek work. The intended effect is to hold States accountable for administering a UC program that provides temporary wage replacement to eligible individuals while they are actively seeking work through a meaningful engagement with the labor market.",
-      "html_url": "https://www.federalregister.gov/documents/2026/11/10/2026-22903/unemployment-insurance-program-national-minimum-weekly-work-search-requirements",
-      "publication_date": "2026-11-10",
+      "abstract": "The Department of Labor (Department or DOL) proposes to amend its regulations regarding the certification of job opportunities offered by employers seeking to employ aliens on a permanent basis in the United States. This Notice of Proposed Rulemaking (NPRM or proposed rule) strengthens the standards by which the Department receives and reviews employers' applications for permanent labor certification and improves the integrity of the overall employment-based immigrant visa program to more effectively protect the wages and job opportunities of U.S. workers similarly employed in the United States. Among the issues addressed in this proposed rule are eliminating further administration of Schedule A, which exempts certain job opportunities from the statutorily required labor market test; strengthening the minimum standards of recruitment to ensure all employers seeking labor certification access the broadest pool of high-quality U.S. workers using the latest technologies and methods; enhancing safeguards for U.S. workers impacted by layoffs, including those laid off by employers using third-party staffing companies and establishing standards for employers to report layoffs; expanding requirements for employers to provide U.S. workers with notice of filing (NOF) applications for permanent labor certification; improving employer compliance with program requirements and consideration of qualified U.S. workers that is comparable to job opportunities for which permanent labor certification is not required; and codifying the Department's practice of electronically receiving, processing, and issuing final determinations on employer requests for prevailing wages and permanent labor certifications. The changes in this proposed rule are consistent with the Secretary of Labor's (Secretary) statutory responsibilities to certify that there are not sufficient workers in the United States who are able, willing, qualified, and available to fill the petitioning employer's job opportunity at the time of application for a visa and admission to the United States, and that the employment of such alien will not adversely affect the wages and working conditions of similarly employed workers in the United States.",
+      "html_url": "https://www.federalregister.gov/documents/2026/11/17/2026-23370/modernizing-the-labor-market-test-and-improving-protections-for-us-workers-in-the-perm-immigrant",
+      "publication_date": "2026-11-17",
       "agencies": [
         {
           "raw_name": "DEPARTMENT OF LABOR",
@@ -448,7 +752,353 @@
           "slug": "employment-and-training-administration"
         }
       ],
-      "hash": "9c85dfecc92ebf5828dd546cc34a0571"
+      "hash": "c993912176622e87898a1411f483d760"
+    },
+    {
+      "title": "Registration for Public API; Correction",
+      "type": "Notice",
+      "abstract": "This is a correction of a notice published September 1, 2026 (91 FR 56221) which in error stated that comments must be received on or before 9/30/2026 and the correction that was published on September 29, 2026 (91 FR 61451) that stated that comments must be received on or before 10/30/2026. The Agency will consider all written comments that are received on or before October 31, 2026.",
+      "html_url": "https://www.federalregister.gov/documents/2026/11/17/2026-23316/registration-for-public-api-correction",
+      "publication_date": "2026-11-17",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF LABOR",
+          "name": "Labor Department",
+          "id": 271,
+          "url": "https://www.federalregister.gov/agencies/labor-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/271",
+          "parent_id": null,
+          "slug": "labor-department"
+        }
+      ],
+      "hash": "535f081abcdef6259b0a84c83b60448f"
+    },
+    {
+      "title": "UL LLC: Application for Expansion of Recognition",
+      "type": "Notice",
+      "abstract": "In this notice, OSHA announces the application of UL LLC for expansion of the scope of recognition as a Nationally Recognized Testing Laboratory (NRTL) and presents the agency's preliminary finding to grant the application.",
+      "html_url": "https://www.federalregister.gov/documents/2026/11/17/2026-23315/ul-llc-application-for-expansion-of-recognition",
+      "publication_date": "2026-11-17",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF LABOR",
+          "name": "Labor Department",
+          "id": 271,
+          "url": "https://www.federalregister.gov/agencies/labor-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/271",
+          "parent_id": null,
+          "slug": "labor-department"
+        },
+        {
+          "raw_name": "Occupational Safety and Health Administration",
+          "name": "Occupational Safety and Health Administration",
+          "id": 386,
+          "url": "https://www.federalregister.gov/agencies/occupational-safety-and-health-administration",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/386",
+          "parent_id": 271,
+          "slug": "occupational-safety-and-health-administration"
+        }
+      ],
+      "hash": "752d1bbb5b1233b239b03f83205d0ae4"
+    },
+    {
+      "title": "SGS North America, Inc.: Grant of Expansion of Recognition",
+      "type": "Notice",
+      "abstract": "In this notice, OSHA announces the final decision to expand the scope of recognition for SGS North America, Inc. as a Nationally Recognized Testing Laboratory (NRTL).",
+      "html_url": "https://www.federalregister.gov/documents/2026/11/17/2026-23314/sgs-north-america-inc-grant-of-expansion-of-recognition",
+      "publication_date": "2026-11-17",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF LABOR",
+          "name": "Labor Department",
+          "id": 271,
+          "url": "https://www.federalregister.gov/agencies/labor-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/271",
+          "parent_id": null,
+          "slug": "labor-department"
+        },
+        {
+          "raw_name": "Occupational Safety and Health Administration",
+          "name": "Occupational Safety and Health Administration",
+          "id": 386,
+          "url": "https://www.federalregister.gov/agencies/occupational-safety-and-health-administration",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/386",
+          "parent_id": 271,
+          "slug": "occupational-safety-and-health-administration"
+        }
+      ],
+      "hash": "82a8fa47a3b0898b33140673c0e336e9"
+    },
+    {
+      "title": "Proposed Extension of Information Collection: Training Plans and Records of Training for Underground Miners and Miners Working at Surface Mines and Surface Areas of Underground Mines",
+      "type": "Notice",
+      "abstract": "The Department of Labor (DOL), as part of its continuing effort to reduce paperwork and respondent burden, conducts a pre- clearance consultation program for all information collections, to provide the public and Federal agencies with an opportunity to comment on proposed collections of information, in accordance with the Paperwork Reduction Act of 1995. This program helps to ensure that requested data can be provided in the desired format, reporting burden (time and financial resources) is minimized, collection instruments are clearly understood, and the impact of collection requirements on respondents can be properly assessed. The Mine Safety and Health Administration (MSHA) is soliciting comments on the information collection titled \"Training Plans and Records of Training for Underground Miners and Miners Working at Surface Mines and Surface Areas of Underground Mines.\"",
+      "html_url": "https://www.federalregister.gov/documents/2026/11/17/2026-23313/proposed-extension-of-information-collection-training-plans-and-records-of-training-for-underground",
+      "publication_date": "2026-11-17",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF LABOR",
+          "name": "Labor Department",
+          "id": 271,
+          "url": "https://www.federalregister.gov/agencies/labor-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/271",
+          "parent_id": null,
+          "slug": "labor-department"
+        },
+        {
+          "raw_name": "Mine Safety and Health Administration",
+          "name": "Mine Safety and Health Administration",
+          "id": 288,
+          "url": "https://www.federalregister.gov/agencies/mine-safety-and-health-administration",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/288",
+          "parent_id": 271,
+          "slug": "mine-safety-and-health-administration"
+        }
+      ],
+      "hash": "9dbe11a29f0f905f46d7822ba7dd3e25"
+    },
+    {
+      "title": "Proposed Extension of Information Collection: Proximity Detection Systems for Continuous Mining Machines in Underground Coal Mines",
+      "type": "Notice",
+      "abstract": "The Department of Labor (DOL), as part of its continuing effort to reduce paperwork and respondent burden, conducts a pre- clearance consultation program for all information collections, to provide the public and Federal agencies with an opportunity to comment on proposed collections of information, in accordance with the Paperwork Reduction Act of 1995. This program helps to ensure that requested data can be provided in the desired format, reporting burden (time and financial resources) is minimized, collection instruments are clearly understood, and the impact of collection requirements on respondents can be properly assessed. The Mine Safety and Health Administration (MSHA) is soliciting comments on the information collection titled \"Proximity Detection Systems for Continuous Mining Machines in Underground Coal Mines.\"",
+      "html_url": "https://www.federalregister.gov/documents/2026/11/17/2026-23312/proposed-extension-of-information-collection-proximity-detection-systems-for-continuous-mining",
+      "publication_date": "2026-11-17",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF LABOR",
+          "name": "Labor Department",
+          "id": 271,
+          "url": "https://www.federalregister.gov/agencies/labor-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/271",
+          "parent_id": null,
+          "slug": "labor-department"
+        },
+        {
+          "raw_name": "Mine Safety and Health Administration",
+          "name": "Mine Safety and Health Administration",
+          "id": 288,
+          "url": "https://www.federalregister.gov/agencies/mine-safety-and-health-administration",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/288",
+          "parent_id": 271,
+          "slug": "mine-safety-and-health-administration"
+        }
+      ],
+      "hash": "8c973200c4547e6f271bdc4bff9b1bea"
+    },
+    {
+      "title": "Petition for Modification of Application of Existing Mandatory Safety Standards",
+      "type": "Notice",
+      "abstract": "This notice is a summary of a petition for modification submitted to the Mine Safety and Health Administration (MSHA) by Ramaco Resources Land Holdings, LLC.",
+      "html_url": "https://www.federalregister.gov/documents/2026/11/17/2026-23311/petition-for-modification-of-application-of-existing-mandatory-safety-standards",
+      "publication_date": "2026-11-17",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF LABOR",
+          "name": "Labor Department",
+          "id": 271,
+          "url": "https://www.federalregister.gov/agencies/labor-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/271",
+          "parent_id": null,
+          "slug": "labor-department"
+        },
+        {
+          "raw_name": "Mine Safety and Health Administration",
+          "name": "Mine Safety and Health Administration",
+          "id": 288,
+          "url": "https://www.federalregister.gov/agencies/mine-safety-and-health-administration",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/288",
+          "parent_id": 271,
+          "slug": "mine-safety-and-health-administration"
+        }
+      ],
+      "hash": "ecb979ada0e92d344dca1effce693782"
+    },
+    {
+      "title": "Petition for Modification of Application of Existing Mandatory Safety Standards",
+      "type": "Notice",
+      "abstract": "This notice is a summary of a petition for modification submitted to the Mine Safety and Health Administration (MSHA) by Crimson Oak Grove Resources, LLC.",
+      "html_url": "https://www.federalregister.gov/documents/2026/11/17/2026-23310/petition-for-modification-of-application-of-existing-mandatory-safety-standards",
+      "publication_date": "2026-11-17",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF LABOR",
+          "name": "Labor Department",
+          "id": 271,
+          "url": "https://www.federalregister.gov/agencies/labor-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/271",
+          "parent_id": null,
+          "slug": "labor-department"
+        },
+        {
+          "raw_name": "Mine Safety and Health Administration",
+          "name": "Mine Safety and Health Administration",
+          "id": 288,
+          "url": "https://www.federalregister.gov/agencies/mine-safety-and-health-administration",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/288",
+          "parent_id": 271,
+          "slug": "mine-safety-and-health-administration"
+        }
+      ],
+      "hash": "419f1a5d4d7382e5365eebcb7a444ce5"
+    },
+    {
+      "title": "Petition for Modification of Application of Existing Mandatory Safety Standards",
+      "type": "Notice",
+      "abstract": "This notice is a summary of a petition for modification submitted to the Mine Safety and Health Administration (MSHA) by Coeur Alaska Inc.",
+      "html_url": "https://www.federalregister.gov/documents/2026/11/17/2026-23309/petition-for-modification-of-application-of-existing-mandatory-safety-standards",
+      "publication_date": "2026-11-17",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF LABOR",
+          "name": "Labor Department",
+          "id": 271,
+          "url": "https://www.federalregister.gov/agencies/labor-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/271",
+          "parent_id": null,
+          "slug": "labor-department"
+        },
+        {
+          "raw_name": "Mine Safety and Health Administration",
+          "name": "Mine Safety and Health Administration",
+          "id": 288,
+          "url": "https://www.federalregister.gov/agencies/mine-safety-and-health-administration",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/288",
+          "parent_id": 271,
+          "slug": "mine-safety-and-health-administration"
+        }
+      ],
+      "hash": "e1393beeb3d5728128bd673c1882d6b0"
+    },
+    {
+      "title": "Petition for Modification of Application of Existing Mandatory Safety Standards",
+      "type": "Notice",
+      "abstract": "This notice is a summary of a petition for modification submitted to the Mine Safety and Health Administration (MSHA) by Crimson Oak Grove Resources, LLC.",
+      "html_url": "https://www.federalregister.gov/documents/2026/11/17/2026-23308/petition-for-modification-of-application-of-existing-mandatory-safety-standards",
+      "publication_date": "2026-11-17",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF LABOR",
+          "name": "Labor Department",
+          "id": 271,
+          "url": "https://www.federalregister.gov/agencies/labor-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/271",
+          "parent_id": null,
+          "slug": "labor-department"
+        },
+        {
+          "raw_name": "Mine Safety and Health Administration",
+          "name": "Mine Safety and Health Administration",
+          "id": 288,
+          "url": "https://www.federalregister.gov/agencies/mine-safety-and-health-administration",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/288",
+          "parent_id": 271,
+          "slug": "mine-safety-and-health-administration"
+        }
+      ],
+      "hash": "1d2ff717e91d27aad7b563f4d46926bb"
+    },
+    {
+      "title": "Petition for Modification of Application of Existing Mandatory Safety Standards",
+      "type": "Notice",
+      "abstract": "This notice is a summary of a petition for modification submitted to the Mine Safety and Health Administration (MSHA) by Ramaco Resources Land Holdings, LLC.",
+      "html_url": "https://www.federalregister.gov/documents/2026/11/17/2026-23307/petition-for-modification-of-application-of-existing-mandatory-safety-standards",
+      "publication_date": "2026-11-17",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF LABOR",
+          "name": "Labor Department",
+          "id": 271,
+          "url": "https://www.federalregister.gov/agencies/labor-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/271",
+          "parent_id": null,
+          "slug": "labor-department"
+        },
+        {
+          "raw_name": "Mine Safety and Health Administration",
+          "name": "Mine Safety and Health Administration",
+          "id": 288,
+          "url": "https://www.federalregister.gov/agencies/mine-safety-and-health-administration",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/288",
+          "parent_id": 271,
+          "slug": "mine-safety-and-health-administration"
+        }
+      ],
+      "hash": "9821b5d32488ceac4119e37a40d20f57"
+    },
+    {
+      "title": "TUV SUD America, Inc.: Grant of Expansion of Recognition and Modification to the NRTL Program's List of Appropriate Test Standards",
+      "type": "Notice",
+      "abstract": "In this notice, OSHA announces the final decision to expand the scope of recognition for TUV SUD America, Inc. (TUVAM) as a Nationally Recognized Testing Laboratory (NRTL). Additionally, OSHA will add four standards to the NRTL Program's List of Appropriate Test Standards.",
+      "html_url": "https://www.federalregister.gov/documents/2026/11/17/2026-23306/tuv-sud-america-inc-grant-of-expansion-of-recognition-and-modification-to-the-nrtl-programs-list-of",
+      "publication_date": "2026-11-17",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF LABOR",
+          "name": "Labor Department",
+          "id": 271,
+          "url": "https://www.federalregister.gov/agencies/labor-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/271",
+          "parent_id": null,
+          "slug": "labor-department"
+        },
+        {
+          "raw_name": "Occupational Safety and Health Administration",
+          "name": "Occupational Safety and Health Administration",
+          "id": 386,
+          "url": "https://www.federalregister.gov/agencies/occupational-safety-and-health-administration",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/386",
+          "parent_id": 271,
+          "slug": "occupational-safety-and-health-administration"
+        }
+      ],
+      "hash": "957e6e85bf4cf3d3179601f8aa07253b"
+    },
+    {
+      "title": "Petition for Modification of Application of Existing Mandatory Safety Standards",
+      "type": "Notice",
+      "abstract": "This notice is a summary of a petition for modification submitted to the Mine Safety and Health Administration (MSHA) by Crimson Oak Grove Resources, LLC.",
+      "html_url": "https://www.federalregister.gov/documents/2026/11/17/2026-23305/petition-for-modification-of-application-of-existing-mandatory-safety-standards",
+      "publication_date": "2026-11-17",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF LABOR",
+          "name": "Labor Department",
+          "id": 271,
+          "url": "https://www.federalregister.gov/agencies/labor-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/271",
+          "parent_id": null,
+          "slug": "labor-department"
+        },
+        {
+          "raw_name": "Mine Safety and Health Administration",
+          "name": "Mine Safety and Health Administration",
+          "id": 288,
+          "url": "https://www.federalregister.gov/agencies/mine-safety-and-health-administration",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/288",
+          "parent_id": 271,
+          "slug": "mine-safety-and-health-administration"
+        }
+      ],
+      "hash": "92aec01b36cce4ee88a44039288048ef"
+    },
+    {
+      "title": "Agency Information Collection Activities; Submission for OMB Review; Comment Request; Request for Examination and/or Treatment",
+      "type": "Notice",
+      "abstract": "The Department of Labor (DOL) is submitting this Office of Workers' Compensation Programs (OWCP)-sponsored information collection request (ICR) to the Office of Management and Budget (OMB) for review and approval in accordance with the Paperwork Reduction Act of 1995 (PRA). Public comments on the ICR are invited.",
+      "html_url": "https://www.federalregister.gov/documents/2026/11/17/2026-23303/agency-information-collection-activities-submission-for-omb-review-comment-request-request-for",
+      "publication_date": "2026-11-17",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF LABOR",
+          "name": "Labor Department",
+          "id": 271,
+          "url": "https://www.federalregister.gov/agencies/labor-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/271",
+          "parent_id": null,
+          "slug": "labor-department"
+        }
+      ],
+      "hash": "1813115e17a05edd8076e54f9f550bab"
     }
   ]
 }

@@ -1,19 +1,26 @@
 {
-  "run_date": "2026-11-17T03:34:27.278684",
-  "total_new_updates": 1,
+  "run_date": "2026-11-24T05:11:30.178406",
+  "total_new_updates": 2,
   "sources": [
     {
       "source": "NIST",
       "success": true,
-      "new_count": 1,
+      "new_count": 2,
       "total_count": 15,
       "new_updates": [
         {
-          "title": "NIST announces the publication of NIST IR 8616",
+          "title": "TLS | NIST Will Revise SP 800-52 Rev. 2",
+          "link": "https://csrc.nist.gov/News/2026/nist-will-revise-tls-guidelines",
+          "published_date": null,
+          "scraped_date": "2026-11-24",
+          "hash": "5a5048d198ef7badbe467ca31edcf238"
+        },
+        {
+          "title": "NIST IR 8616 | ANSI/NIST-ITL 1-2025 MRS",
           "link": "https://csrc.nist.gov/News/2026/nist-announces-the-publication-of-nist-ir-8616",
           "published_date": null,
-          "scraped_date": "2026-11-17",
-          "hash": "ff2926d56642285135578ca756c14bc0"
+          "scraped_date": "2026-11-24",
+          "hash": "6114501d07c869f0f734b5d26d2ab78c"
         }
       ]
     },

@@ -1,162 +1,189 @@
 {
   "metadata": {
-    "last_checked": "2026-12-01T09:47:08.252903",
+    "last_checked": "2026-12-08T07:00:53.365678",
     "agencies": [
       "labor-department",
       "animal-and-plant-health-inspection-service"
     ],
-    "total_updates": 8,
-    "new_updates": 8,
+    "total_updates": 10,
+    "new_updates": 10,
     "lookback_days": 7
   },
   "updates": [
     {
-      "title": "Agency Information Collection Activities; Submission for OMB Review; Comment Request; Safety Program for Surface Mobile Equipment",
-      "type": "Notice",
-      "abstract": "The Department of Labor (DOL) is submitting this Mine Safety & Health Administration (MSHA)-sponsored information collection request (ICR) to the Office of Management and Budget (OMB) for review and approval in accordance with the Paperwork Reduction Act of 1995 (PRA). Public comments on the ICR are invited.",
-      "html_url": "https://www.federalregister.gov/documents/2026/11/30/2026-24201/agency-information-collection-activities-submission-for-omb-review-comment-request-safety-program",
-      "publication_date": "2026-11-30",
-      "agencies": [
-        {
-          "raw_name": "DEPARTMENT OF LABOR",
-          "name": "Labor Department",
-          "id": 271,
-          "url": "https://www.federalregister.gov/agencies/labor-department",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/271",
-          "parent_id": null,
-          "slug": "labor-department"
-        }
-      ],
-      "hash": "a998638b6722eef57c5c99846b601ddf"
-    },
-    {
-      "title": "Agency Information Collection Activities; Submission for OMB Review; Comment Request; Safety Defects; Examination, Correction, and Records",
-      "type": "Notice",
-      "abstract": "The Department of Labor (DOL) is submitting this Mine Safety & Health Administration (MSHA)-sponsored information collection request (ICR) to the Office of Management and Budget (OMB) for review and approval in accordance with the Paperwork Reduction Act of 1995 (PRA). Public comments on the ICR are invited.",
-      "html_url": "https://www.federalregister.gov/documents/2026/11/30/2026-24200/agency-information-collection-activities-submission-for-omb-review-comment-request-safety-defects",
-      "publication_date": "2026-11-30",
-      "agencies": [
-        {
-          "raw_name": "DEPARTMENT OF LABOR",
-          "name": "Labor Department",
-          "id": 271,
-          "url": "https://www.federalregister.gov/agencies/labor-department",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/271",
-          "parent_id": null,
-          "slug": "labor-department"
-        }
-      ],
-      "hash": "b0fc2b2364928844d9a8d371ee16f62e"
-    },
-    {
-      "title": "Agency Information Collection Activities; Submission for OMB Review; Comment Request; Mine Accident, Injury, and Illness Report and Quarterly Mine Employment and Coal Production Report",
-      "type": "Notice",
-      "abstract": "The Department of Labor (DOL) is submitting this Mine Safety & Health Administration (MSHA)-sponsored information collection request (ICR) to the Office of Management and Budget (OMB) for review and approval in accordance with the Paperwork Reduction Act of 1995 (PRA). Public comments on the ICR are invited.",
-      "html_url": "https://www.federalregister.gov/documents/2026/11/30/2026-24199/agency-information-collection-activities-submission-for-omb-review-comment-request-mine-accident",
-      "publication_date": "2026-11-30",
-      "agencies": [
-        {
-          "raw_name": "DEPARTMENT OF LABOR",
-          "name": "Labor Department",
-          "id": 271,
-          "url": "https://www.federalregister.gov/agencies/labor-department",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/271",
-          "parent_id": null,
-          "slug": "labor-department"
-        }
-      ],
-      "hash": "1c423606912fc947e57aad46f410e760"
-    },
-    {
-      "title": "Proposed Extension of Information Collection; Representative Payee Report, Representative Payee Report (Short Form), and Physician's/Medical Officer's Statement [OMB Control No. 1240-0020]",
-      "type": "Notice",
-      "abstract": "The Department of Labor (DOL) is soliciting comments concerning a proposed extension for the authority to conduct the information collection request (ICR) titled, \"Representative Payee Report, Representative Payee Report (Short Form), and Physician's/Medical Officer's Statement.\" This comment request is part of continuing Departmental efforts to reduce paperwork and respondent burden in accordance with the Paperwork Reduction Act of 1995 (PRA).",
-      "html_url": "https://www.federalregister.gov/documents/2026/11/30/2026-24198/proposed-extension-of-information-collection-representative-payee-report-representative-payee-report",
-      "publication_date": "2026-11-30",
-      "agencies": [
-        {
-          "raw_name": "DEPARTMENT OF LABOR",
-          "name": "Labor Department",
-          "id": 271,
-          "url": "https://www.federalregister.gov/agencies/labor-department",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/271",
-          "parent_id": null,
-          "slug": "labor-department"
-        },
-        {
-          "raw_name": "Office of Workers' Compensation Programs",
-          "name": "Workers' Compensation Programs Office",
-          "id": 530,
-          "url": "https://www.federalregister.gov/agencies/workers-compensation-programs-office",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/530",
-          "parent_id": 271,
-          "slug": "workers-compensation-programs-office"
-        }
-      ],
-      "hash": "efb58ab4549ab6b4f028d2e1dfc64e04"
-    },
-    {
-      "title": "Advisory Council on Employee Welfare and Pension Benefit Plans; Notice of Charter Renewal",
-      "type": "Notice",
-      "abstract": null,
-      "html_url": "https://www.federalregister.gov/documents/2026/11/30/2026-24197/advisory-council-on-employee-welfare-and-pension-benefit-plans-notice-of-charter-renewal",
-      "publication_date": "2026-11-30",
-      "agencies": [
-        {
-          "raw_name": "DEPARTMENT OF LABOR",
-          "name": "Labor Department",
-          "id": 271,
-          "url": "https://www.federalregister.gov/agencies/labor-department",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/271",
-          "parent_id": null,
-          "slug": "labor-department"
-        },
-        {
-          "raw_name": "Employee Benefits Security Administration",
-          "name": "Employee Benefits Security Administration",
-          "id": 131,
-          "url": "https://www.federalregister.gov/agencies/employee-benefits-security-administration",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/131",
-          "parent_id": 271,
-          "slug": "employee-benefits-security-administration"
-        }
-      ],
-      "hash": "9132ce6c8e7f8e0fdec3298a7d39059d"
-    },
-    {
-      "title": "Federal-State Unemployment Compensation Program: Certifications for 2026 Under the Federal Unemployment Tax Act",
-      "type": "Notice",
-      "abstract": "The Secretary of Labor signed the annual certifications under the Federal Unemployment Tax Act, thereby enabling employers who make contributions to state unemployment funds to obtain certain credits against their liability for the Federal unemployment tax. By letter, the certifications were transmitted to the Secretary of the Treasury. The letter and certifications are printed below.",
-      "html_url": "https://www.federalregister.gov/documents/2026/11/25/2026-23978/federal-state-unemployment-compensation-program-certifications-for-2026-under-the-federal",
-      "publication_date": "2026-11-25",
-      "agencies": [
-        {
-          "raw_name": "DEPARTMENT OF LABOR",
-          "name": "Labor Department",
-          "id": 271,
-          "url": "https://www.federalregister.gov/agencies/labor-department",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/271",
-          "parent_id": null,
-          "slug": "labor-department"
-        },
-        {
-          "raw_name": "Employment and Training Administration",
-          "name": "Employment and Training Administration",
-          "id": 133,
-          "url": "https://www.federalregister.gov/agencies/employment-and-training-administration",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/133",
-          "parent_id": 271,
-          "slug": "employment-and-training-administration"
-        }
-      ],
-      "hash": "8330b94000d6b718378c2b29a45ba646"
-    },
-    {
-      "title": "Loyalty and the Exclusive Purpose Rule in Selecting Plan Investments and Exercising Shareholder Rights",
+      "title": "Horse Protection",
       "type": "Proposed Rule",
-      "abstract": "In this proposed rule, the Department of Labor (Department) clarifies the fiduciary duty of loyalty under the Employee Retirement Income Security Act of 1974 (ERISA). The proposed rule affirms that ERISA's duty of loyalty requires fiduciaries to act with the exclusive purpose of ensuring retirement security and providing promised benefits to plan participants and their beneficiaries. The amendments clarify the neutral application of ERISA's fiduciary duties of prudence and loyalty to selecting investments and investment courses of action, and to exercising shareholder rights, including proxy voting, the use of written proxy voting policies and guidelines, and shareholder engagement activities. The amendments would enhance the regulation by adding an affirmative expression of the duty of loyalty that is more consistent with the statute, and removing the tiebreaker test and participant preference provisions, which do not comport with the best reading of the statute and are susceptible to abuse, including use by a fiduciary as pretext to employ plan assets to pursue personal preferences or objectives unrelated to financial benefits under the plan. In the Department's view, the best reading of ERISA's exclusive purpose provision is and has always been that a plan fiduciary may not start with an ulterior motive or consider any factors collateral to plan participants' financial interests during any part of the process of making investment-selection decisions. The proposal would strengthen the fiduciary standards of pension and retirement plans covered by ERISA as instructed in President Trump's Executive Order 14366, Protecting American Investors from Foreign-Owned and Politically Motivated Proxy Advisors.",
-      "html_url": "https://www.federalregister.gov/documents/2026/11/24/2026-23936/loyalty-and-the-exclusive-purpose-rule-in-selecting-plan-investments-and-exercising-shareholder",
-      "publication_date": "2026-11-24",
+      "abstract": "We are extending the comment period for a proposed rule to revise the regulations promulgated under the Horse Protection Act (the November 2026 proposed rule). On May 8, 2024, the Animal and Plant Health Inspection Service (APHIS) of the United States Department of Agriculture published in the Federal Register a final rule that amended the Horse Protection Act regulations (the May 2024 Horse Protection final rule). The November 2026 proposed rule proposed to remove the provisions of the May 2024 Horse Protection final rule that have been vacated by court order and proposed to withdraw the remaining non- vacated provisions of the May 2024 Horse Protection final rule to ensure that the regulations afford due process and better align with the Act. It also proposed to amend the regulations by revising, among other things, the certification requirements for training and licensing of designated qualified persons (DQPs); enhancing DQP inspection procedures and the process for appealing APHIS inspections before any possible disqualification by management; and clarifying that if a horse is determined to be sore, it is disqualified from participating in the class in which the inspection took place and not the entire event. This action will allow interested persons additional time to prepare and submit comments.",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/07/2026-24771/horse-protection",
+      "publication_date": "2026-12-07",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF AGRICULTURE",
+          "name": "Agriculture Department",
+          "id": 12,
+          "url": "https://www.federalregister.gov/agencies/agriculture-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/12",
+          "parent_id": null,
+          "slug": "agriculture-department"
+        },
+        {
+          "raw_name": "Animal and Plant Health Inspection Service",
+          "name": "Animal and Plant Health Inspection Service",
+          "id": 22,
+          "url": "https://www.federalregister.gov/agencies/animal-and-plant-health-inspection-service",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/22",
+          "parent_id": 12,
+          "slug": "animal-and-plant-health-inspection-service"
+        }
+      ],
+      "hash": "e831911176a7db763221ab7bf60aad4d"
+    },
+    {
+      "title": "TUV SUD America, Inc.: Application for Expansion of Recognition",
+      "type": "Notice",
+      "abstract": "In this notice, OSHA announces the application of TUV SUD America, Inc. (TUVAM), for expansion of the scope of recognition as a Nationally Recognized Testing Laboratory (NRTL) and presents the agency's preliminary finding to grant the application. TUVAM requests the addition of one test standard and one recognized testing site to the NRTL scope of recognition.",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/03/2026-24512/tuv-sud-america-inc-application-for-expansion-of-recognition",
+      "publication_date": "2026-12-03",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF LABOR",
+          "name": "Labor Department",
+          "id": 271,
+          "url": "https://www.federalregister.gov/agencies/labor-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/271",
+          "parent_id": null,
+          "slug": "labor-department"
+        },
+        {
+          "raw_name": "Occupational Safety and Health Administration",
+          "name": "Occupational Safety and Health Administration",
+          "id": 386,
+          "url": "https://www.federalregister.gov/agencies/occupational-safety-and-health-administration",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/386",
+          "parent_id": 271,
+          "slug": "occupational-safety-and-health-administration"
+        }
+      ],
+      "hash": "d06620ec67221cfe6c11321472808435"
+    },
+    {
+      "title": "RETC, LLC: Grant of Expansion of Recognition",
+      "type": "Notice",
+      "abstract": "In this notice, OSHA announces the final decision to expand the scope of recognition for RETC, LLC as a Nationally Recognized Testing Laboratory (NRTL).",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/03/2026-24508/retc-llc-grant-of-expansion-of-recognition",
+      "publication_date": "2026-12-03",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF LABOR",
+          "name": "Labor Department",
+          "id": 271,
+          "url": "https://www.federalregister.gov/agencies/labor-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/271",
+          "parent_id": null,
+          "slug": "labor-department"
+        },
+        {
+          "raw_name": "Occupational Safety and Health Administration",
+          "name": "Occupational Safety and Health Administration",
+          "id": 386,
+          "url": "https://www.federalregister.gov/agencies/occupational-safety-and-health-administration",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/386",
+          "parent_id": 271,
+          "slug": "occupational-safety-and-health-administration"
+        }
+      ],
+      "hash": "fde4358060485d34ae939b93641a65ab"
+    },
+    {
+      "title": "Intertek Testing Services NA, Inc.: Grant of Expansion of Recognition",
+      "type": "Notice",
+      "abstract": "In this notice, OSHA announces the final decision to expand the scope of recognition for Intertek Testing Services NA, Inc. as a Nationally Recognized Testing Laboratory (NRTL).",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/03/2026-24507/intertek-testing-services-na-inc-grant-of-expansion-of-recognition",
+      "publication_date": "2026-12-03",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF LABOR",
+          "name": "Labor Department",
+          "id": 271,
+          "url": "https://www.federalregister.gov/agencies/labor-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/271",
+          "parent_id": null,
+          "slug": "labor-department"
+        },
+        {
+          "raw_name": "Occupational Safety and Health Administration",
+          "name": "Occupational Safety and Health Administration",
+          "id": 386,
+          "url": "https://www.federalregister.gov/agencies/occupational-safety-and-health-administration",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/386",
+          "parent_id": 271,
+          "slug": "occupational-safety-and-health-administration"
+        }
+      ],
+      "hash": "8b2b99b3adc45ad1b50c80c10e17a834"
+    },
+    {
+      "title": "Notice of Request for Revision to and Extension of Approval of an Information Collection; Phytophthora Ramorum; Quarantine and Regulations",
+      "type": "Notice",
+      "abstract": "In accordance with the Paperwork Reduction Act of 1995, this notice announces the Animal and Plant Health Inspection Service's intention to request a revision to and extension of approval of an information collection associated with the regulations for the interstate movement of regulated articles to prevent the spread of Phytophthora ramorum.",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/03/2026-24497/notice-of-request-for-revision-to-and-extension-of-approval-of-an-information-collection",
+      "publication_date": "2026-12-03",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF AGRICULTURE",
+          "name": "Agriculture Department",
+          "id": 12,
+          "url": "https://www.federalregister.gov/agencies/agriculture-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/12",
+          "parent_id": null,
+          "slug": "agriculture-department"
+        },
+        {
+          "raw_name": "Animal and Plant Health Inspection Service",
+          "name": "Animal and Plant Health Inspection Service",
+          "id": 22,
+          "url": "https://www.federalregister.gov/agencies/animal-and-plant-health-inspection-service",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/22",
+          "parent_id": 12,
+          "slug": "animal-and-plant-health-inspection-service"
+        }
+      ],
+      "hash": "b6a148efeff8a2e0eb1a796d62366cdc"
+    },
+    {
+      "title": "Notice of Request for Revision to and Extension of Approval of an Information Collection; Lacey Act Declaration Requirement; Plants and Plant Products",
+      "type": "Notice",
+      "abstract": "In accordance with the Paperwork Reduction Act of 1995, this notice announces the Animal and Plant Health Inspection Service's intention to request a revision to and extension of approval of an information collection required by the Lacey Act for the importation of certain plants and plant products.",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/03/2026-24451/notice-of-request-for-revision-to-and-extension-of-approval-of-an-information-collection-lacey-act",
+      "publication_date": "2026-12-03",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF AGRICULTURE",
+          "name": "Agriculture Department",
+          "id": 12,
+          "url": "https://www.federalregister.gov/agencies/agriculture-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/12",
+          "parent_id": null,
+          "slug": "agriculture-department"
+        },
+        {
+          "raw_name": "Animal and Plant Health Inspection Service",
+          "name": "Animal and Plant Health Inspection Service",
+          "id": 22,
+          "url": "https://www.federalregister.gov/agencies/animal-and-plant-health-inspection-service",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/22",
+          "parent_id": 12,
+          "slug": "animal-and-plant-health-inspection-service"
+        }
+      ],
+      "hash": "f4e15725f14ae7ab7ef80dfa9c1d30d5"
+    },
+    {
+      "title": "Proposed Exemption for Certain Prohibited Transactions Involving Sculptor Capital Management, Inc. and Its Affiliates (Sculptor) Located in New York, NY",
+      "type": "Notice",
+      "abstract": "If granted, this proposed exemption would permit Sculptor, formerly Och-Ziff Capital Management Group LLC, to rely on Prohibited Transaction Exemption (PTE) 84-14 (the QPAM exemption) notwithstanding a judgment of conviction involving a former subsidiary of Och-Ziff, if certain conditions are met.",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/02/2026-24440/proposed-exemption-for-certain-prohibited-transactions-involving-sculptor-capital-management-inc-and",
+      "publication_date": "2026-12-02",
       "agencies": [
         {
           "raw_name": "DEPARTMENT OF LABOR",
@@ -177,26 +204,91 @@
           "slug": "employee-benefits-security-administration"
         }
       ],
-      "hash": "f34bb752c11feb9c5e37a96d23c43d13"
+      "hash": "89f28268a9e02a2916dc3e8439772310"
     },
     {
-      "title": "Agency Information Collection Activities; Submission for OMB Review; Comment Request; Medical Travel Refund Request",
+      "title": "Notice of Request for Extension of Approval of an Information Collection; Approval of Laboratories To Conduct Official Testing",
       "type": "Notice",
-      "abstract": "The Department of Labor (DOL) is submitting this Office of Workers' Compensation Programs (OWCP)-sponsored information collection request (ICR) to the Office of Management and Budget (OMB) for review and approval in accordance with the Paperwork Reduction Act of 1995 (PRA). Public comments on the ICR are invited.",
-      "html_url": "https://www.federalregister.gov/documents/2026/11/24/2026-23867/agency-information-collection-activities-submission-for-omb-review-comment-request-medical-travel",
-      "publication_date": "2026-11-24",
+      "abstract": "In accordance with the Paperwork Reduction Act of 1995, this notice announces the Animal and Plant Health Inspection Service's intention to request an extension of approval of an information collection associated with the regulations for the approval of laboratories to conduct official disease testing.",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/02/2026-24402/notice-of-request-for-extension-of-approval-of-an-information-collection-approval-of-laboratories-to",
+      "publication_date": "2026-12-02",
       "agencies": [
         {
-          "raw_name": "DEPARTMENT OF LABOR",
-          "name": "Labor Department",
-          "id": 271,
-          "url": "https://www.federalregister.gov/agencies/labor-department",
-          "json_url": "https://www.federalregister.gov/api/v1/agencies/271",
+          "raw_name": "DEPARTMENT OF AGRICULTURE",
+          "name": "Agriculture Department",
+          "id": 12,
+          "url": "https://www.federalregister.gov/agencies/agriculture-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/12",
           "parent_id": null,
-          "slug": "labor-department"
+          "slug": "agriculture-department"
+        },
+        {
+          "raw_name": "Animal and Plant Health Inspection Service",
+          "name": "Animal and Plant Health Inspection Service",
+          "id": 22,
+          "url": "https://www.federalregister.gov/agencies/animal-and-plant-health-inspection-service",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/22",
+          "parent_id": 12,
+          "slug": "animal-and-plant-health-inspection-service"
         }
       ],
-      "hash": "41b3b4ec69fbff9a7810649a2284dbda"
+      "hash": "0111d5c2370f34ac88839417b61af11c"
+    },
+    {
+      "title": "Notice of Request for Revision to and Extension of Approval of an Information Collection; Revisions to Import Regulations for Horses",
+      "type": "Notice",
+      "abstract": "In accordance with the Paperwork Reduction Act of 1995, this notice announces the Animal and Plant Health Inspection Service's intention to request a revision to and extension of approval of an information collection associated with the import of horses into the United States.",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/02/2026-24401/notice-of-request-for-revision-to-and-extension-of-approval-of-an-information-collection-revisions",
+      "publication_date": "2026-12-02",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF AGRICULTURE",
+          "name": "Agriculture Department",
+          "id": 12,
+          "url": "https://www.federalregister.gov/agencies/agriculture-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/12",
+          "parent_id": null,
+          "slug": "agriculture-department"
+        },
+        {
+          "raw_name": "Animal and Plant Health Inspection Service",
+          "name": "Animal and Plant Health Inspection Service",
+          "id": 22,
+          "url": "https://www.federalregister.gov/agencies/animal-and-plant-health-inspection-service",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/22",
+          "parent_id": 12,
+          "slug": "animal-and-plant-health-inspection-service"
+        }
+      ],
+      "hash": "b80031bcd167167f4b699d5ecb4f6eba"
+    },
+    {
+      "title": "Notice of Request for Revision to and Extension of Approval of an Information Collection; Imports of Live Fish, Fertilized Eggs, and Gametes From Tilapia Lake Virus-Susceptible Species",
+      "type": "Notice",
+      "abstract": "In accordance with the Paperwork Reduction Act of 1995, this notice announces the Animal and Plant Health Inspection Service's intention to request a revision to and extension of approval of an information collection associated with the regulations for the importation of live fish, fertilized eggs, and gametes from Tilapia Lake Virus-susceptible species into the United States.",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/02/2026-24400/notice-of-request-for-revision-to-and-extension-of-approval-of-an-information-collection-imports-of",
+      "publication_date": "2026-12-02",
+      "agencies": [
+        {
+          "raw_name": "DEPARTMENT OF AGRICULTURE",
+          "name": "Agriculture Department",
+          "id": 12,
+          "url": "https://www.federalregister.gov/agencies/agriculture-department",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/12",
+          "parent_id": null,
+          "slug": "agriculture-department"
+        },
+        {
+          "raw_name": "Animal and Plant Health Inspection Service",
+          "name": "Animal and Plant Health Inspection Service",
+          "id": 22,
+          "url": "https://www.federalregister.gov/agencies/animal-and-plant-health-inspection-service",
+          "json_url": "https://www.federalregister.gov/api/v1/agencies/22",
+          "parent_id": 12,
+          "slug": "animal-and-plant-health-inspection-service"
+        }
+      ],
+      "hash": "65d51a90b75240b5d2d16c43d11aa298"
     }
   ]
 }

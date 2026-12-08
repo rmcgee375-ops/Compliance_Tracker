@@ -1,13 +1,21 @@
 {
-  "run_date": "2026-12-01T09:47:07.898926",
-  "total_new_updates": 0,
+  "run_date": "2026-12-08T07:00:53.074386",
+  "total_new_updates": 1,
   "sources": [
     {
       "source": "NIST",
       "success": true,
-      "new_count": 0,
+      "new_count": 1,
       "total_count": 15,
-      "new_updates": []
+      "new_updates": [
+        {
+          "title": "CSF 2.0 Semiconductor Manufacturing Profile",
+          "link": "https://csrc.nist.gov/News/2026/csf-2-0-semiconductor-manufacturing-profile",
+          "published_date": null,
+          "scraped_date": "2026-12-08",
+          "hash": "d7d770569a46eda5a5f5d2c19e525070"
+        }
+      ]
     },
     {
       "source": "GDPR/EDPB",
